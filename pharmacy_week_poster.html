@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki ya Famasia 2026 - Chama cha Wafamasia Tanzania Kanda ya Magharibi</title>
+    <meta name="description" content="Posita ya Wiki ya Famasia 2026 - Chama cha Wafamasia Tanzania, Kanda ya Magharibi">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0D9488;
+            --primary-light: #14B8A6;
+            --primary-dark: #0F766E;
+            --accent: #F59E0B;
+            --accent-light: #FCD34D;
+            --accent-dark: #D97706;
+            --deep-blue: #0C1445;
+            --royal-blue: #1E3A8A;
+            --emerald: #059669;
+            --emerald-light: #34D399;
+            --white: #FFFFFF;
+            --off-white: #F0F9FF;
+            --gold: #F59E0B;
+            --gold-light: #FDE68A;
+            --red-accent: #EF4444;
+            --purple: #7C3AED;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', 'Inter', sans-serif;
+            background: linear-gradient(160deg, #0C1445 0%, #1E3A8A 25%, #0D9488 50%, #059669 75%, #0C1445 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .poster-container {
+            width: 900px;
+            max-width: 100%;
+            background: linear-gradient(180deg, #0C1445 0%, #122066 15%, #0D4F5A 40%, #0D9488 60%, #059669 80%, #0C1445 100%);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5), 0 0 60px rgba(13, 148, 136, 0.3);
+            position: relative;
+        }
+
+        /* Animated background particles */
+        .poster-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(2px 2px at 10% 10%, rgba(255,255,255,0.15) 50%, transparent 100%),
+                radial-gradient(2px 2px at 20% 30%, rgba(255,255,255,0.1) 50%, transparent 100%),
+                radial-gradient(3px 3px at 40% 15%, rgba(255,255,255,0.12) 50%, transparent 100%),
+                radial-gradient(2px 2px at 60% 25%, rgba(255,255,255,0.1) 50%, transparent 100%),
+                radial-gradient(2px 2px at 80% 10%, rgba(255,255,255,0.15) 50%, transparent 100%),
+                radial-gradient(2px 2px at 90% 35%, rgba(255,255,255,0.08) 50%, transparent 100%),
+                radial-gradient(3px 3px at 15% 50%, rgba(255,255,255,0.1) 50%, transparent 100%),
+                radial-gradient(2px 2px at 50% 45%, rgba(255,255,255,0.12) 50%, transparent 100%),
+                radial-gradient(2px 2px at 75% 55%, rgba(255,255,255,0.1) 50%, transparent 100%),
+                radial-gradient(2px 2px at 85% 60%, rgba(255,255,255,0.08) 50%, transparent 100%);
+            pointer-events: none;
+            z-index: 1;
+            animation: twinkle 4s ease-in-out infinite alternate;
+        }
+
+        @keyframes twinkle {
+            0% { opacity: 0.6; }
+            100% { opacity: 1; }
+        }
+
+        /* Decorative floating shapes */
+        .floating-shape {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.08;
+            z-index: 1;
+            animation: floatShape 8s ease-in-out infinite;
+        }
+
+        .floating-shape:nth-child(1) {
+            width: 300px;
+            height: 300px;
+            background: var(--accent);
+            top: -50px;
+            right: -80px;
+            animation-delay: 0s;
+        }
+
+        .floating-shape:nth-child(2) {
+            width: 200px;
+            height: 200px;
+            background: var(--emerald-light);
+            top: 400px;
+            left: -60px;
+            animation-delay: 2s;
+        }
+
+        .floating-shape:nth-child(3) {
+            width: 250px;
+            height: 250px;
+            background: var(--purple);
+            bottom: 200px;
+            right: -80px;
+            animation-delay: 4s;
+        }
+
+        .floating-shape:nth-child(4) {
+            width: 150px;
+            height: 150px;
+            background: var(--gold);
+            bottom: -30px;
+            left: 30%;
+            animation-delay: 1s;
+        }
+
+        @keyframes floatShape {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* ===== TOP HEADER SECTION ===== */
+        .header-section {
+            padding: 35px 40px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .org-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 8px 24px;
+            border-radius: 50px;
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .org-badge .rx-symbol {
+            font-size: 22px;
+            color: var(--accent);
+            font-weight: 800;
+        }
+
+        .org-badge span {
+            color: var(--white);
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Official PST Logo */
+        .pst-logo {
+            width: 130px;
+            height: 130px;
+            margin: 0 auto 15px;
+            position: relative;
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        .pst-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 50%;
+            filter: drop-shadow(0 0 25px rgba(52, 211, 153, 0.4)) drop-shadow(0 4px 15px rgba(0,0,0,0.3));
+            border: 3px solid rgba(255,255,255,0.2);
+            background: rgba(255,255,255,0.95);
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .event-label {
+            font-size: 14px;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            font-weight: 600;
+            margin-bottom: 8px;
+            animation: fadeInDown 1s ease-out 0.2s both;
+        }
+
+        .main-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 62px;
+            font-weight: 900;
+            color: var(--white);
+            line-height: 1.05;
+            margin-bottom: 8px;
+            text-shadow: 0 4px 30px rgba(0,0,0,0.3);
+            animation: fadeInDown 1s ease-out 0.4s both;
+        }
+
+        .main-title .year {
+            display: block;
+            font-family: 'Outfit', sans-serif;
+            font-size: 90px;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--accent), var(--gold-light), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            filter: drop-shadow(0 2px 10px rgba(245, 158, 11, 0.4));
+        }
+
+        .subtitle-line {
+            height: 3px;
+            width: 120px;
+            background: linear-gradient(90deg, transparent, var(--accent), transparent);
+            margin: 15px auto;
+            border-radius: 3px;
+        }
+
+        .zone-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+            color: var(--deep-blue);
+            font-weight: 700;
+            font-size: 16px;
+            padding: 10px 32px;
+            border-radius: 50px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 20px rgba(245, 158, 11, 0.4);
+            animation: fadeInDown 1s ease-out 0.6s both;
+        }
+
+        /* ===== THEME SECTION ===== */
+        .theme-section {
+            padding: 25px 40px;
+            text-align: center;
+        }
+
+        .theme-card {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 20px;
+            padding: 28px 35px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .theme-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-light), var(--accent), var(--emerald-light));
+        }
+
+        .theme-label {
+            font-size: 12px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .theme-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--white);
+            line-height: 1.3;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .theme-text em {
+            font-style: italic;
+            color: var(--emerald-light);
+        }
+
+        .theme-subtext {
+            font-size: 15px;
+            color: rgba(255,255,255,0.9);
+            margin-top: 10px;
+            font-weight: 400;
+            line-height: 1.5;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+        }
+
+        /* ===== KEY AREAS GRID ===== */
+        .areas-section {
+            padding: 20px 40px 25px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .section-header h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section-header .header-line {
+            height: 2px;
+            width: 80px;
+            background: linear-gradient(90deg, transparent, var(--accent), transparent);
+            margin: 8px auto 0;
+        }
+
+        .areas-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .area-card {
+            background: rgba(0,0,0,0.25);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 18px;
+            padding: 24px 20px;
+            text-align: left;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .area-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            border-radius: 4px 0 0 4px;
+        }
+
+        .area-card:nth-child(1)::before { background: linear-gradient(180deg, #0D9488, #14B8A6); }
+        .area-card:nth-child(2)::before { background: linear-gradient(180deg, #F59E0B, #FBBF24); }
+        .area-card:nth-child(3)::before { background: linear-gradient(180deg, #7C3AED, #A78BFA); }
+        .area-card:nth-child(4)::before { background: linear-gradient(180deg, #EF4444, #F87171); }
+        .area-card:nth-child(5)::before { background: linear-gradient(180deg, #059669, #34D399); }
+        .area-card:nth-child(6)::before { background: linear-gradient(180deg, #3B82F6, #60A5FA); }
+
+        .area-card:hover {
+            transform: translateY(-4px);
+            background: rgba(0,0,0,0.35);
+            border-color: rgba(255,255,255,0.25);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .area-card .icon-circle {
+            width: 52px;
+            height: 52px;
+            min-width: 52px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            position: relative;
+        }
+
+        .area-card:nth-child(1) .icon-circle { background: linear-gradient(135deg, #0D9488, #14B8A6); }
+        .area-card:nth-child(2) .icon-circle { background: linear-gradient(135deg, #F59E0B, #FBBF24); }
+        .area-card:nth-child(3) .icon-circle { background: linear-gradient(135deg, #7C3AED, #A78BFA); }
+        .area-card:nth-child(4) .icon-circle { background: linear-gradient(135deg, #EF4444, #F87171); }
+        .area-card:nth-child(5) .icon-circle { background: linear-gradient(135deg, #059669, #34D399); }
+        .area-card:nth-child(6) .icon-circle { background: linear-gradient(135deg, #3B82F6, #60A5FA); }
+
+        .area-card-content {
+            flex: 1;
+        }
+
+        .area-card h3 {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.4);
+        }
+
+        .area-card .area-desc {
+            font-size: 13px;
+            color: rgba(255,255,255,0.9);
+            line-height: 1.5;
+            font-weight: 400;
+            margin-bottom: 8px;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .area-card .area-highlights {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .area-card .area-tag {
+            font-size: 10px;
+            color: rgba(255,255,255,0.9);
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+        }
+
+        /* ===== ACTIVITIES SECTION ===== */
+        .activities-section {
+            padding: 15px 40px 25px;
+        }
+
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .activity-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(0,0,0,0.25);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 12px;
+            padding: 14px 16px;
+            transition: all 0.3s ease;
+        }
+
+        .activity-item:hover {
+            background: rgba(0,0,0,0.35);
+            border-color: rgba(255,255,255,0.25);
+            transform: translateX(4px);
+        }
+
+        .activity-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            flex-shrink: 0;
+            background: rgba(255,255,255,0.1);
+        }
+
+        .activity-text {
+            font-size: 14px;
+            color: var(--white);
+            font-weight: 600;
+            line-height: 1.3;
+            text-shadow: 0 1px 3px rgba(0,0,0,0.4);
+        }
+
+        .activity-text small {
+            display: block;
+            color: rgba(255,255,255,0.85);
+            font-size: 12px;
+            font-weight: 400;
+            margin-top: 2px;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+        }
+
+        /* ===== CALL TO ACTION ===== */
+        .cta-section {
+            padding: 20px 40px;
+            text-align: center;
+        }
+
+        .cta-banner {
+            background: linear-gradient(135deg, rgba(245,158,11,0.2), rgba(13,148,136,0.2));
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(245,158,11,0.3);
+            border-radius: 20px;
+            padding: 28px 35px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-banner::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at center, rgba(245,158,11,0.05) 0%, transparent 60%);
+            animation: rotateBg 10s linear infinite;
+        }
+
+        @keyframes rotateBg {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .cta-banner > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-title {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--accent-light);
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .cta-message {
+            font-size: 16px;
+            color: var(--white);
+            line-height: 1.5;
+            font-weight: 400;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .cta-message strong {
+            color: var(--emerald-light);
+        }
+
+        /* ===== STATS BAR ===== */
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px 40px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--accent), var(--gold-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 11px;
+            color: rgba(255,255,255,0.85);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 2px;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+        }
+
+        /* ===== DATE & VENUE ===== */
+        .info-section {
+            padding: 15px 40px;
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .info-chip {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 12px;
+            padding: 12px 20px;
+        }
+
+        .info-chip .chip-icon {
+            font-size: 20px;
+        }
+
+        .info-chip .chip-text {
+            font-size: 13px;
+            color: var(--white);
+            font-weight: 500;
+        }
+
+        .info-chip .chip-text small {
+            display: block;
+            color: rgba(255,255,255,0.85);
+            font-size: 11px;
+            font-weight: 400;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer-section {
+            padding: 20px 40px 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .footer-section::before {
+            content: '';
+            display: block;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            margin-bottom: 20px;
+        }
+
+        .footer-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .footer-logo-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .footer-logo-item .logo-circle {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+        }
+
+        .footer-logo-item span {
+            font-size: 10px;
+            color: rgba(255,255,255,0.5);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-logo-item a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-logo-item a:hover {
+            transform: translateY(-4px);
+        }
+
+        .footer-logo-item a:hover .logo-circle {
+            border-color: rgba(255,255,255,0.5);
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+            background: rgba(255,255,255,0.2);
+        }
+
+        .footer-logo-item a:hover span {
+            color: var(--accent-light);
+        }
+
+        .hashtags {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+
+        .hashtag {
+            font-size: 12px;
+            color: var(--primary-light);
+            font-weight: 600;
+            background: rgba(13,148,136,0.15);
+            padding: 4px 12px;
+            border-radius: 20px;
+            border: 1px solid rgba(13,148,136,0.2);
+        }
+
+        .footer-text {
+            font-size: 12px;
+            color: rgba(255,255,255,0.7);
+            font-weight: 400;
+            line-height: 1.5;
+        }
+
+        .footer-text strong {
+            color: rgba(255,255,255,0.85);
+        }
+
+        /* ===== DECORATIVE MORTAR & PESTLE SVG ===== */
+        .deco-mortar {
+            position: absolute;
+            opacity: 0.04;
+            z-index: 1;
+        }
+
+        /* ===== PRINT STYLES ===== */
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .poster-container {
+                box-shadow: none;
+                border-radius: 0;
+                width: 100%;
+            }
+            .area-card:hover,
+            .activity-item:hover {
+                transform: none;
+            }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .poster-container {
+                border-radius: 16px;
+            }
+            .header-section {
+                padding: 25px 20px 15px;
+            }
+            .main-title {
+                font-size: 40px;
+            }
+            .main-title .year {
+                font-size: 56px;
+            }
+            .theme-section,
+            .areas-section,
+            .activities-section,
+            .cta-section,
+            .info-section,
+            .footer-section {
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+            .areas-grid {
+                grid-template-columns: 1fr;
+            }
+            .activities-grid {
+                grid-template-columns: 1fr;
+            }
+            .stats-bar {
+                gap: 20px;
+            }
+            .theme-text {
+                font-size: 22px;
+            }
+            .zone-badge {
+                font-size: 13px;
+                padding: 8px 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .areas-grid {
+                grid-template-columns: 1fr;
+            }
+            .main-title {
+                font-size: 32px;
+            }
+            .main-title .year {
+                font-size: 44px;
+            }
+            .info-section {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        /* Decorative DNA helix pattern */
+        .dna-pattern {
+            position: absolute;
+            right: 20px;
+            top: 100px;
+            opacity: 0.06;
+            z-index: 1;
+        }
+
+        .pill-deco {
+            position: absolute;
+            opacity: 0.05;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="poster-container">
+        <!-- Floating decorative shapes -->
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+
+        <!-- Decorative DNA pattern -->
+        <svg class="dna-pattern" width="40" height="300" viewBox="0 0 40 300">
+            <path d="M5,0 Q20,15 35,0 Q20,15 5,30 Q20,45 35,30 Q20,45 5,60 Q20,75 35,60 Q20,75 5,90 Q20,105 35,90 Q20,105 5,120 Q20,135 35,120 Q20,135 5,150 Q20,165 35,150 Q20,165 5,180 Q20,195 35,180 Q20,195 5,210 Q20,225 35,210 Q20,225 5,240 Q20,255 35,240 Q20,255 5,270 Q20,285 35,270 Q20,285 5,300" stroke="white" stroke-width="2" fill="none"/>
+        </svg>
+
+        <div class="content">
+
+            <!-- ===== HEADER ===== -->
+            <section class="header-section">
+                <div class="org-badge">
+                    <span class="rx-symbol">℞</span>
+                    <span>Chama cha Wafamasia Tanzania</span>
+                </div>
+
+                <!-- Official PST Logo -->
+                <div class="pst-logo">
+                    <img src="pst_logo.png" alt="Pharmaceutical Society of Tanzania Logo">
+                </div>
+
+                <p class="event-label">Maadhimisho ya Kitaifa</p>
+                <h1 class="main-title">
+                    Wiki ya Famasia
+                    <span class="year">2026</span>
+                </h1>
+                <div class="subtitle-line"></div>
+                <div class="zone-badge">🌍 Kanda ya Magharibi</div>
+            </section>
+
+            <!-- ===== THEME ===== -->
+            <section class="theme-section">
+                <div class="theme-card">
+                    <p class="theme-label">✦ Kauli Mbiu ✦</p>
+                    <h2 class="theme-text">
+                        "Mfamasia: <em>Nguzo ya Afya</em>,<br>
+                        Mlinzi wa Dawa Salama Kwa Kila Mtu"
+                    </h2>
+                    <p class="theme-subtext">
+                        Tunajivunia taaluma yetu — Tunapigania afya bora kwa jamii yetu kupitia huduma bora za dawa
+                    </p>
+                </div>
+            </section>
+
+            <!-- ===== KEY AREAS ===== -->
+            <section class="areas-section">
+                <div class="section-header">
+                    <h2>Maeneo Muhimu</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="areas-grid">
+                    <div class="area-card">
+                        <div class="icon-circle">💊</div>
+                        <div class="area-card-content">
+                            <h3>Matumizi Salama ya Dawa</h3>
+                            <p class="area-desc">Kuelimisha jamii juu ya jinsi ya kutumia dawa kwa usahihi — kufuata dozi zilizowekwa na daktari, kuelewa madhara yanayoweza kutokea, na kuepuka kutumia dawa bila ushauri wa kitaalamu. Usalama wa dawa ni haki ya kila mtu.</p>
+                            <div class="area-highlights">
+                                <span class="area-tag">Dozi Sahihi</span>
+                                <span class="area-tag">Madhara ya Dawa</span>
+                                <span class="area-tag">Kinga</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="area-card">
+                        <div class="icon-circle">🩺</div>
+                        <div class="area-card-content">
+                            <h3>Ushauri wa Kitaalamu</h3>
+                            <p class="area-desc">Mfamasia anakupa ushauri wa kitaalamu kuhusu dawa zako — jinsi dawa zinavyofanya kazi, mwingiliano unaoweza kutokea baina ya dawa mbalimbali, na jinsi ya kuzihifadhi vizuri. Tembelea mfamasia wako kwa ushauri wa bure.</p>
+                            <div class="area-highlights">
+                                <span class="area-tag">Mwingiliano wa Dawa</span>
+                                <span class="area-tag">Hifadhi ya Dawa</span>
+                                <span class="area-tag">Ushauri Bure</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="area-card">
+                        <div class="icon-circle">🔬</div>
+                        <div class="area-card-content">
+                            <h3>Utafiti na Ubunifu</h3>
+                            <p class="area-desc">Kukuza utafiti wa kisayansi katika ugunduzi wa dawa mpya, teknolojia za kisasa za utengenezaji dawa, na maendeleo ya taaluma ya famasia nchini Tanzania. Ubunifu ni msingi wa maendeleo ya afya ya taifa letu.</p>
+                            <div class="area-highlights">
+                                <span class="area-tag">Ugunduzi wa Dawa</span>
+                                <span class="area-tag">Teknolojia Mpya</span>
+                                <span class="area-tag">Sayansi</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="area-card">
+                        <div class="icon-circle">🛡️</div>
+                        <div class="area-card-content">
+                            <h3>Kupambana na Dawa Bandia</h3>
+                            <p class="area-desc">Kuimarisha mifumo ya udhibiti ili kuhakikisha dawa zinazoingia sokoni zina ubora unaotakiwa. Dawa bandia ni hatari kwa maisha — tunapigania kulinda jamii dhidi ya dawa ghushi, zilizoisha muda, na zisizo na viwango.</p>
+                            <div class="area-highlights">
+                                <span class="area-tag">Udhibiti wa Ubora</span>
+                                <span class="area-tag">TMDA</span>
+                                <span class="area-tag">Usalama</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="area-card">
+                        <div class="icon-circle">🌿</div>
+                        <div class="area-card-content">
+                            <h3>Dawa za Asili na Mitishamba</h3>
+                            <p class="area-desc">Kuthamini na kukuza utafiti wa dawa za jadi za Tanzania kwa njia za kisayansi. Kuhakikisha mitishamba inatumika kwa usalama na ufanisi, na kuunganisha tiba za jadi na tiba za kisasa kwa manufaa ya afya ya jamii.</p>
+                            <div class="area-highlights">
+                                <span class="area-tag">Tiba Asili</span>
+                                <span class="area-tag">Utafiti wa Mimea</span>
+                                <span class="area-tag">Usalama</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="area-card">
+                        <div class="icon-circle">🤝</div>
+                        <div class="area-card-content">
+                            <h3>Ushirikiano wa Afya</h3>
+                            <p class="area-desc">Kufanya kazi pamoja na madaktari, wauguzi, na wataalamu wengine wa afya ili kutoa huduma bora kwa wagonjwa. Mfamasia ni sehemu muhimu ya timu ya afya — tunahimiza ushirikiano wa karibu kwa manufaa ya jamii nzima.</p>
+                            <div class="area-highlights">
+                                <span class="area-tag">Timu ya Afya</span>
+                                <span class="area-tag">Huduma Bora</span>
+                                <span class="area-tag">Jamii</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== ACTIVITIES ===== -->
+            <section class="activities-section">
+                <div class="section-header">
+                    <h2>Shughuli & Matukio</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="activities-grid">
+                    <div class="activity-item">
+                        <div class="activity-icon">🏥</div>
+                        <div class="activity-text">
+                            Upimaji Bure wa Afya
+                            <small>Shinikizo la damu, kisukari, na ushauri</small>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">📚</div>
+                        <div class="activity-text">
+                            Semina na Makongamano
+                            <small>Mada mbalimbali za kitaalamu</small>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🎓</div>
+                        <div class="activity-text">
+                            Elimu kwa Jamii
+                            <small>Matumizi bora ya dawa na kujikinga magonjwa</small>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🏆</div>
+                        <div class="activity-text">
+                            Tuzo za Ubora
+                            <small>Kutambua wafamasia bora na huduma bora</small>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🎭</div>
+                        <div class="activity-text">
+                            Burudani na Michezo
+                            <small>Maonyesho ya utamaduni na michezo ya pamoja</small>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🚶</div>
+                        <div class="activity-text">
+                            Maandamano ya Afya
+                            <small>Kutembea mitaani kuhamasisha jamii</small>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">💉</div>
+                        <div class="activity-text">
+                            Chanjo na Kinga
+                            <small>Huduma za chanjo na elimu ya kinga</small>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">🌐</div>
+                        <div class="activity-text">
+                            Maonyesho ya Teknolojia
+                            <small>Ubunifu mpya katika sekta ya famasia</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== STATS ===== -->
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <div class="stat-number">7</div>
+                    <div class="stat-label">Siku za Sherehe</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">Shughuli</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Wasemaji</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Washiriki</div>
+                </div>
+            </div>
+
+            <!-- ===== CALL TO ACTION ===== -->
+            <section class="cta-section">
+                <div class="cta-banner">
+                    <p class="cta-title">🌟 Wito kwa Jamii Yote! 🌟</p>
+                    <p class="cta-message">
+                        Mfamasia wako ni <strong>rafiki wa afya yako</strong>. Tembelea famasia yako na upate ushauri 
+                        wa kitaalamu kuhusu dawa zako. Kumbuka — <strong>dawa sahihi, wakati sahihi, dozi sahihi</strong>!
+                    </p>
+                </div>
+            </section>
+
+            <!-- ===== DATE & VENUE INFO ===== -->
+            <section class="info-section">
+                <div class="info-chip">
+                    <span class="chip-icon">📅</span>
+                    <div class="chip-text">
+                        Septemba 2026
+                        <small>Wiki ya Tatu — Nchi Nzima</small>
+                    </div>
+                </div>
+                <div class="info-chip">
+                    <span class="chip-icon">📍</span>
+                    <div class="chip-text">
+                        Kanda ya Magharibi
+                        <small>Mwanza, Kagera, Shinyanga, Geita, Simiyu, Kigoma</small>
+                    </div>
+                </div>
+                <div class="info-chip">
+                    <span class="chip-icon">📞</span>
+                    <div class="chip-text">
+                        Wasiliana Nasi
+                        <small>pst.westernzone@pharmacy.or.tz</small>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== FOOTER ===== -->
+            <footer class="footer-section">
+                <div class="footer-logos">
+                    <div class="footer-logo-item">
+                        <a href="https://www.pst.or.tz" target="_blank" rel="noopener noreferrer">
+                            <div class="logo-circle" style="padding: 0; overflow: hidden;">
+                                <img src="pst_logo.png" alt="PST" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                            </div>
+                            <span>PST</span>
+                        </a>
+                    </div>
+                    <div class="footer-logo-item">
+                        <a href="https://www.moh.go.tz" target="_blank" rel="noopener noreferrer">
+                            <div class="logo-circle">⚕️</div>
+                            <span>Wizara ya Afya</span>
+                        </a>
+                    </div>
+                    <div class="footer-logo-item">
+                        <a href="https://www.tmda.go.tz" target="_blank" rel="noopener noreferrer">
+                            <div class="logo-circle">🏛️</div>
+                            <span>TMDA</span>
+                        </a>
+                    </div>
+                    <div class="footer-logo-item">
+                        <a href="https://www.pc.go.tz" target="_blank" rel="noopener noreferrer">
+                            <div class="logo-circle">🎓</div>
+                            <span>Pharmacy Council</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hashtags">
+                    <span class="hashtag">#WikiYaFamasia2026</span>
+                    <span class="hashtag">#MfamasiaWako</span>
+                    <span class="hashtag">#DawaSalama</span>
+                    <span class="hashtag">#AfyaBora</span>
+                    <span class="hashtag">#PST_WesternZone</span>
+                </div>
+
+                <p class="footer-text">
+                    <strong>Chama cha Wafamasia Tanzania — Kanda ya Magharibi</strong><br>
+                    Pharmaceutical Society of Tanzania — Western Zone<br>
+                    © 2026 Haki Zote Zimehifadhiwa | Kwa Afya ya Taifa Letu
+                </p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
